@@ -1,0 +1,25 @@
+h1 {
+    text-align: center;
+    color: blue
+}
+
+body {
+
+    background: url(https://images.pexels.com/photos/311039/pexels-photo-311039.jpeg?cs=srgb&dl=pexels-lum3n-44775-311039.jpg&fm=jpg);
+    background-position: center;
+    background-repeat: no repeat;
+    background-size: cover;
+    height: 100vh;
+}
+p{
+    font-size:20px;color: rgb(6, 6, 6);
+}
+img{
+    width: 200px;height: 300px;
+}
+div{
+    width: 50px;
+    height: 20px;
+    background-color: rebeccapurple;
+}
+
